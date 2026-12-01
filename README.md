@@ -104,7 +104,9 @@ A project in **KDN Lab** usually starts with “I wonder if I can self-host that
 
 ## 🎵 [Beyond the terminal](https://github.com/KDN-Cloud/b.aklein.studio)
 
-At **The Sound Booth**, I get to tinker with a different kind of gear. I love messing around with drum machines and synths, dialing in a sound, and seeing what happens when I let the audio drive the visuals.
+At **The Sound Booth**, I get to tinker with a different kind of gear. I love messing around with drum machines and synths and seeing where a groove takes me.
+
+Oh, and if you’ve ever thought, “This bassline needs a hyperspace tunnel,” I built a psychedelic visualizer for you. Put on a track and watch the visuals get weird in time with the beat. [Take a Visual Trip](https://trip.aklein.studio/)
 
 <p align="left">
   <img src="https://img.shields.io/badge/Ableton_Live-11-00ff00?style=for-the-badge&logo=ableton&logoColor=black" alt="Ableton Live 11" />
