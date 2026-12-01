@@ -16,7 +16,7 @@
 
 ## A bit about me
 
-I work on networks, Linux systems, and the automation that keeps them running. My favorite part is tracing a problem across the stack, figuring out what happened, and leaving behind a playbook or a dashboard that makes the next one easier.
+I work on networks, Linux and FreeBSD systems, and the automation that keeps them running. My favorite part is tracing a problem across the stack, figuring out what happened, and leaving behind a playbook or a dashboard that makes the next one easier.
 
 ## What I work with
 
