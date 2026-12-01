@@ -1,25 +1,24 @@
 <div align="center">
   <img src="./img/20251128_220553.jpg" width="120" style="border-radius: 50%; border: 2px solid #00d2ff;" alt="Marshmellow the cat" />
-  <h1>AK</h1>
+  <h1>Hey, I’m AK 👋</h1>
   <p>
-    <b>Network Architect</b> &nbsp;•&nbsp;
     <b>Infrastructure Engineer</b> &nbsp;•&nbsp;
-    <b>Automation Engineer</b> &nbsp;•&nbsp;
-    <b>Homelab Enthusiast</b>
+    <b>Networking &amp; Automation</b> &nbsp;•&nbsp;
+    <b>Homelab Tinkerer</b>
   </p>
   <img src="https://img.shields.io/badge/Automation-Powered-00d2ff?style=for-the-badge&logo=robot&logoColor=white" alt="Automation powered" />
   <img src="https://img.shields.io/badge/Architecture-Enterprise_Standards-blue?style=for-the-badge&logo=diagrams.net&logoColor=white" alt="Enterprise architecture standards" />
   <img src="https://img.shields.io/badge/Infrastructure_as_Code-Active-623CE4?style=for-the-badge&logo=terraform&logoColor=white" alt="Infrastructure as code active" />
   <img src="https://img.shields.io/badge/Security-Hardened-red?style=for-the-badge&logo=pfsense&logoColor=white" alt="Security hardened" />
   <img src="https://img.shields.io/badge/CrowdSec-IDS%2FIPS%20Active-E01E5A?style=for-the-badge&logo=shield&logoColor=white" alt="CrowdSec IDS/IPS active" />
-  <img src="https://img.shields.io/badge/Status-99.9%25_Uptime-success?style=for-the-badge&logo=uptimerobot&logoColor=white" alt="99.9 percent uptime" />
+  <img src="https://img.shields.io/badge/Uptime_Target-99.9%25-success?style=for-the-badge&amp;logo=uptimerobot&amp;logoColor=white" alt="99.9 percent uptime target" />
 </div>
 
-## System Overview
+## A bit about me
 
-I build reliable, secure, and automated systems across enterprise infrastructure and containerized environments. My approach combines production-grade observability, CI/CD practices, and isolation by design so services remain resilient as they scale.
+I work on networks, Linux systems, and the automation that keeps them running. My favorite part is tracing a problem across the stack, figuring out what happened, and leaving behind a playbook or a dashboard that makes the next one easier.
 
-## Technical Arsenal
+## What I work with
 
 <table>
   <tr>
@@ -62,24 +61,26 @@ I build reliable, secure, and automated systems across enterprise infrastructure
   </tr>
 </table>
 
-## 🏠 Homelab Blueprint
+## 🏠 In my homelab
 
-My private lab is the R&amp;D environment for my professional work—a place to test configurations before they reach production.
+A project in **KDN Lab** usually starts with “I wonder if I can self-host that.” Then I’m figuring out where it belongs on the network, making the setup repeatable with Ansible or Terraform, and adding a check so I know when it stops working. I enjoy that whole process, even when a quick experiment turns into an evening.
 
-- **Automation first:** Version-controlled Ansible playbooks and Terraform manifests manage server state and deployments.
-- **Hardened security:** pfSense at the edge, strict inter-VLAN routing, local recursive DNS with Unbound, and automated TLS certificate rotation.
-- **Production-at-home observability:** Centralized monitoring built around a 99.9% uptime standard.
+## A couple of projects
 
-## 🏗️ [Homelab Stack](https://github.com/stars/variablenix/lists/my-homelab-stack)
+- [KDN Observability Stack](https://github.com/variablenix/kdn-observability-stack) shares Grafana dashboards and monitoring configs from my lab.
+- [soju-tui](https://github.com/variablenix/soju-tui) is a keyboard-driven terminal UI for managing a soju IRC bouncer.
 
-Tools, services, and projects powering KDN Lab.
+## 🏗️ [Homelab stack](https://github.com/stars/variablenix/lists/my-homelab-stack)
 
 <p align="left">
   <img src="https://img.shields.io/badge/pfSense-Firewall-black?style=for-the-badge&logo=pfsense" alt="pfSense firewall" />
   <img src="https://img.shields.io/badge/VLAN_Segmentation-Active-orange?style=for-the-badge" alt="Active VLAN segmentation" />
   <img src="https://img.shields.io/badge/Unbound-Recursive_DNS-4A5568?style=for-the-badge" alt="Unbound recursive DNS" />
+  <img src="https://img.shields.io/badge/Cloudflare-DNS_%26_Tunnels-F38020?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare DNS and tunnels" />
+  <img src="https://img.shields.io/badge/Nginx_Proxy_Manager-Reverse_Proxy-009639?style=for-the-badge&amp;logo=nginx&amp;logoColor=white" alt="Nginx Proxy Manager reverse proxy" />
   <img src="https://img.shields.io/badge/Terraform-Infrastructure_as_Code-623CE4?style=for-the-badge&logo=terraform" alt="Terraform infrastructure as code" />
   <img src="https://img.shields.io/badge/Ansible-Configuration_Mgmt-EE0000?style=for-the-badge&logo=ansible" alt="Ansible configuration management" />
+  <img src="https://img.shields.io/badge/Semaphore_UI-Automation_Runs-3657CB?style=for-the-badge" alt="Semaphore UI automation runs" />
   <img src="https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge&logo=docker" alt="Docker containerization" />
   <img src="https://img.shields.io/badge/Dockhand-Container_Management-24292e?style=for-the-badge&logo=docker" alt="Dockhand container management" />
   <img src="https://img.shields.io/badge/Proxmox%2FESXi-Virtualization-orange?style=for-the-badge" alt="Proxmox and ESXi virtualization" />
@@ -97,9 +98,13 @@ Tools, services, and projects powering KDN Lab.
   <img src="https://img.shields.io/badge/Prometheus-Monitoring-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus monitoring" />
   <img src="https://img.shields.io/badge/InfluxDB-Time_Series-00A3E0?style=for-the-badge&logo=influxdb&logoColor=white" alt="InfluxDB time series database" />
   <img src="https://img.shields.io/badge/Telegraf-Metrics-E5282A?style=for-the-badge&logo=telegraf&logoColor=white" alt="Telegraf metrics" />
+  <img src="https://img.shields.io/badge/Uptime_Kuma-Uptime_Monitoring-287047?style=for-the-badge&amp;logo=uptimekuma&amp;logoColor=white" alt="Uptime Kuma uptime monitoring" />
+  <img src="https://img.shields.io/badge/Jellyfin-Media_Server-00A4DC?style=for-the-badge&amp;logo=jellyfin&amp;logoColor=white" alt="Jellyfin media server" />
 </p>
 
-## 🎵 [Beyond the Terminal](https://github.com/KDN-Cloud/b.aklein.studio)
+## 🎵 [Beyond the terminal](https://github.com/KDN-Cloud/b.aklein.studio)
+
+At **The Sound Booth**, I get to tinker with a different kind of gear. I love messing around with drum machines and synths, dialing in a sound, and seeing what happens when I let the audio drive the visuals.
 
 <p align="left">
   <img src="https://img.shields.io/badge/Ableton_Live-11-00ff00?style=for-the-badge&logo=ableton&logoColor=black" alt="Ableton Live 11" />
@@ -110,8 +115,6 @@ Tools, services, and projects powering KDN Lab.
   <img src="https://img.shields.io/badge/Drum_Machines-Analog_%26_Digital-red?style=for-the-badge&logo=native-instruments&logoColor=white" alt="Analog and digital drum machines" />
   <img src="https://img.shields.io/badge/Synthesizers-Sound_Design-blueviolet?style=for-the-badge&logo=moog&logoColor=white" alt="Synthesizers and sound design" />
 </p>
-
-When I’m not configuring subnets, I’m at **The Sound Booth**, exploring audio engineering, studio automation, and generative audio-visual systems.
 
 ![GitHub Foundations badge](https://github.com/variablenix/variablenix/assets/472631/3ee2fe1b-6a43-4533-93ac-41dad07cc937)
 ![GitHub administrator badge](https://github.com/variablenix/variablenix/assets/472631/762b398e-b954-47e6-9a77-9ee6478edc61)
