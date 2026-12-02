@@ -70,7 +70,7 @@ I work on networks, Linux and FreeBSD systems, and the automation that keeps the
   <img src="https://img.shields.io/badge/Linux-3F3520?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux" />
   <img src="https://img.shields.io/badge/FreeBSD-A62125?style=flat-square&amp;logo=freebsd&amp;logoColor=white" alt="FreeBSD" />
   <img src="https://img.shields.io/badge/Proxmox%20VE-A34000?style=flat-square&amp;logo=proxmox&amp;logoColor=white" alt="Proxmox VE" />
-  <img src="https://img.shields.io/badge/VMware%20ESXi-334155?style=flat-square&amp;logo=vmware&amp;logoColor=white" alt="VMware ESXi" />
+  <img src="https://img.shields.io/badge/QEMU%2FKVM-334155?style=flat-square&amp;logo=qemu&amp;logoColor=white" alt="QEMU/KVM" />
   <img src="https://img.shields.io/badge/Docker-155A93?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Dockhand-334155?style=flat-square" alt="Dockhand" />
   <img src="https://img.shields.io/badge/Kubernetes-244EAB?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" />
@@ -132,7 +132,7 @@ A project in **KDN Lab** usually starts with “I wonder if I can self-host that
 
 <p>
   <img src="https://img.shields.io/badge/Proxmox%20VE-A34000?style=flat-square&amp;logo=proxmox&amp;logoColor=white" alt="Proxmox VE" />
-  <img src="https://img.shields.io/badge/VMware%20ESXi-334155?style=flat-square&amp;logo=vmware&amp;logoColor=white" alt="VMware ESXi" />
+  <img src="https://img.shields.io/badge/QEMU%2FKVM-334155?style=flat-square&amp;logo=qemu&amp;logoColor=white" alt="QEMU/KVM" />
   <img src="https://img.shields.io/badge/Docker-155A93?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Docker%20Compose-155A93?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker Compose" />
   <img src="https://img.shields.io/badge/Dockhand-334155?style=flat-square" alt="Dockhand" />
